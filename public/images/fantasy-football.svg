@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#172411"/>
+  <path d="M45 40H755V410H45Z M135 40V410 M225 40V410 M575 40V410 M665 40V410"
+        fill="none" stroke="#a3e635" stroke-opacity=".3" stroke-width="3"/>
+  <g transform="translate(400 145)">
+    <path d="M-50-51H50V-12C50 20 27 43 0 43S-50 20-50-12Z" fill="#bef264"/>
+    <path d="M-50-35H-76V-22C-76 10-58 21-36 21 M50-35H76V-22C76 10 58 21 36 21"
+          fill="none" stroke="#bef264" stroke-width="8"/>
+    <path d="M0 38V73 M-28 78H28" stroke="#bef264" stroke-linecap="round" stroke-width="10"/>
+  </g>
+  <text x="400" y="300" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="52" font-weight="700">Fantasy Football</text>
+  <text x="400" y="345" text-anchor="middle" fill="#bef264" font-family="system-ui,sans-serif" font-size="22" letter-spacing="5">AWARDS</text>
+</svg>

@@ -18,6 +18,15 @@ export default function Projects() {
         />
 
         <ProjectItems
+          title="Fantasy Football Awards"
+          description="Explore the trophy count and standout awards built from weekly ESPN fantasy football lineups and scoring."
+          link="/projects/fantasy-football"
+          imgSrc="/images/fantasy-football.svg"
+          altText="View Fantasy Football Awards"
+          sameTab
+        />
+
+        <ProjectItems
           title="Healthcare Claims Intelligence"
           description="An interactive Tableau dashboard analyzing synthetic healthcare claims data to identify cost drivers, compare in-network and out-of-network costs, and evaluate opportunities to reduce allowed cost through network utilization shifts."
           link="/projects/healthcare-claims"
