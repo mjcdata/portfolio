@@ -18,11 +18,12 @@ export default function Projects() {
         />
 
         <ProjectItems
-          title="Fantasy Football Awards"
-          description="Explore the trophy count and standout awards built from weekly ESPN fantasy football lineups and scoring."
+          title="Fantasy Football Awards Dashboard"
+          description="Explore the full awards dashboard and trophy count built from weekly ESPN fantasy football lineups and scoring."
           link="/projects/fantasy-football"
-          imgSrc="/images/fantasy-football.svg"
-          altText="View Fantasy Football Awards"
+          imgSrc="/images/fantasy-football-banner.png"
+          fantasyTheme
+          altText="View Fantasy Football Awards Dashboard"
           sameTab
         />
 
