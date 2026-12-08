@@ -69,3 +69,11 @@ I'm open to opportunities and conversations involving data analytics, business i
 - **LinkedIn:** [Malcolm Connor](https://www.linkedin.com/in/malcolmjconnor)
 
 Thank you for visiting my portfolio!
+## Fantasy Football Awards
+
+The `/projects/fantasy-football` page shows award highlights and the trophy
+count from the [Fantasy Football awards feed](https://mjcdata.github.io/fantasy-football/awards.json).
+The browser reads the feed on page load. To update the results, follow the
+[Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally)
+and publish the reviewed results there. A portfolio rebuild is not needed.
+If the feed is unavailable, the page links to the full awards recap.

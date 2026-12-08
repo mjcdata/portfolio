@@ -1,9 +1,9 @@
 'use client';
 
-export default function ProjectItems({ title, description, link, imgSrc, altText }) {
+export default function ProjectItems({ title, description, link, imgSrc, altText, sameTab = false }) {
   return (
     <div className="p-12 rounded-lg hover:border-none w-full">
-      <a href={link} target="_blank" rel="noopener noreferrer" className="flex justify-center">
+      <a href={link} target={sameTab ? undefined : '_blank'} rel={sameTab ? undefined : 'noopener noreferrer'} className="flex justify-center">
         <img 
           src={imgSrc} 
           alt={altText} 
