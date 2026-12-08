@@ -72,4 +72,4 @@ Thank you for visiting my portfolio!
 
 ## Fantasy Football Awards
 
-The `/projects/fantasy-football` page embeds the [original awards recap](https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html) without changing its design, charts, or content. To update the awards, follow the [Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally) and publish the reviewed recap there. No portfolio rebuild is needed. The portfolio page also links directly to the recap.
+The `/projects/fantasy-football` page embeds the [original awards recap](https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html) without changing its design, charts, or content. To update the awards, follow the [Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally) and publish the reviewed recap there. No portfolio rebuild is needed. The portfolio page also links to the Fantasy Football source repository.
