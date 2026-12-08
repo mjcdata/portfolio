@@ -45,7 +45,7 @@ My data analytics projects also demonstrate experience with technologies includi
 
 Search for a current NBA player to see their five closest historical comparisons by statistical similarity. [Open NBA Player Similarity](https://nba-player-similarity.vercel.app/).
 
-### Fantasy Football Awards
+### Fantasy Football Awards Dashboard
 
 The `/projects/fantasy-football` page embeds the [original awards recap](https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html) without changing its design, charts, or content. To update the awards, follow the [Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally) and publish the reviewed recap there. No portfolio rebuild is needed. The portfolio page also links to the Fantasy Football source repository.
 
