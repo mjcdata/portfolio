@@ -18,11 +18,11 @@ export default function Projects() {
         />
 
         <ProjectItems
-          title="Fantasy Football Awards"
+          title="Fantasy Football Awards Dashboard"
           description="Explore the trophy count and standout awards built from weekly ESPN fantasy football lineups and scoring."
           link="/projects/fantasy-football"
           imgSrc="/images/fantasy-football.svg"
-          altText="View Fantasy Football Awards"
+          altText="View Fantasy Football Awards Dashboard"
           sameTab
         />
 
@@ -33,27 +33,7 @@ export default function Projects() {
           imgSrc="/images/healthcare.png"
           altText="Healthcare Claims Intelligence Tableau Dashboard"
         />
-
-
-        <ProjectItems
-          title="AI Ecosystem Intelligence"
-          description="An experimental analytics project built by a team of AI agents that planned, developed, and reviewed the work through GitHub, with flexible instructions and overall direction provided by me. The dashboard explores AI adoption, coding-agent usage, use cases, and benchmark performance across multiple public data sources."
-          link="/projects/ai-ecosystem-intelligence"
-          imgSrc="/images/ai-eco-project.png"
-          altText="AI Ecosystem Intelligence"
-        />
-
-        
-        <ProjectItems
-          title="Retail Revenue Intelligence"
-          description="An interactive Tableau dashboard analyzing retail revenue performance, customer behavior, product trends, returns, and international market performance using the UCI Online Retail II dataset."
-          link="/projects/retail-revenue"
-          imgSrc="/images/revenue.png"
-          altText="Retail Revenue Intelligence Dashboard"
-        />
-
-
-        </div>
+      </div>
     </section>
   );
 }

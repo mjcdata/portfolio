@@ -38,7 +38,18 @@ My data analytics projects also demonstrate experience with technologies includi
 - **Jupyter Notebook / Google Colab**
 
 ## Projects
-**[View Projects on Portfolio](https://malcolmjconnor.com)**
+
+[View projects on the portfolio](https://malcolmjconnor.com/#projects)
+
+### NBA Player Similarity
+
+[Open NBA Player Similarity](https://nba-player-similarity.vercel.app/) to select a player from the current NBA season and find their five closest historical matches.
+
+### Fantasy Football Awards Dashboard
+
+[Open the Fantasy Football Awards Dashboard](https://malcolmjconnor.com/projects/fantasy-football) for trophy counts and awards based on weekly ESPN fantasy football lineups and scoring.
+
+The `/projects/fantasy-football` page embeds the [original awards recap](https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html) without changing its design, charts, or content. To update the awards, follow the [Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally) and publish the reviewed recap there. No portfolio rebuild is needed. The portfolio page also links to the Fantasy Football source repository.
 
 ### Healthcare Claims Intelligence
 
@@ -47,18 +58,6 @@ A healthcare analytics project using synthetic claims data to identify cost driv
 The project includes data generation, data profiling, data quality assessment, cleaning, SQL and Python analysis, scenario modeling, and an interactive Tableau dashboard.
 
 The analysis identified outpatient procedures as the largest allowed cost category and evaluated the cost impact of shifting eligible out-of-network utilization toward in-network providers.
-
-### AI Ecosystem Intelligence
-
-An experimental analytics project built through an AI-agent workflow, with overall direction and approval provided by me. The project explores AI adoption, coding-agent usage, use cases, and benchmark performance across multiple public data sources.
-
-The portfolio includes an interactive dashboard presenting the project's verified data snapshots and analysis.
-
-### Retail Revenue Intelligence
-
-An end-to-end retail analytics project analyzing transactional ecommerce data to understand revenue performance, customer purchasing behavior, product performance, returns, and international sales.
-
-The project includes data profiling, cleaning, business analysis, documentation, and an interactive Tableau dashboard designed to communicate key revenue insights.
 
 ## Contact
 
@@ -69,7 +68,3 @@ I'm open to opportunities and conversations involving data analytics, business i
 - **LinkedIn:** [Malcolm Connor](https://www.linkedin.com/in/malcolmjconnor)
 
 Thank you for visiting my portfolio!
-
-## Fantasy Football Awards
-
-The `/projects/fantasy-football` page embeds the [original awards recap](https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html) without changing its design, charts, or content. To update the awards, follow the [Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally) and publish the reviewed recap there. No portfolio rebuild is needed. The portfolio page also links to the Fantasy Football source repository.
