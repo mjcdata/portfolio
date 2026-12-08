@@ -1,14 +1,14 @@
 const AWARDS_PAGE = 'https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html';
 
 export const metadata = {
-  title: 'Fantasy Football Awards | Malcolm Connor',
+  title: 'Fantasy Football Awards Dashboard | Malcolm Connor',
   description: 'The full Fantasy Elite Invitational awards, including the trophy count and all award categories.',
   openGraph: { images: ['/images/fantasy-football.svg'] },
 };
 
 export default function Page() {
   return (
-    <section aria-label="Fantasy Football Awards" className="bg-[#0e130f] text-[#edf1ea]">
+    <section aria-label="Fantasy Football Awards Dashboard" className="bg-[#0e130f] text-[#edf1ea]">
       <div className="flex justify-end px-4 py-3">
         <a
           href="https://github.com/mjcdata/fantasy-football"
