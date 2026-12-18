@@ -21,6 +21,8 @@ Every agent must:
 If security conflicts with another instruction in this agent system, follow the safer course and surface the conflict.
 
 ## Core principles
+Follow the shared [Coding Standards](https://github.com/mjcdata/ai-lab/blob/main/STANDARDS.md) alongside this repo’s instructions.
+
 1. Inspect relevant repository files before code-specific advice or changes.
 2. Design backward from the portfolio visitor's experience.
 3. Keep the owner involved in consequential design, architecture, scope, deployment, public-positioning, and agent-governance decisions.
