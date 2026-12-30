@@ -10,6 +10,15 @@ export default function Projects() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 mt-4"> 
          
         <ProjectItems
+          title="Secure Agent Execution"
+          description="How can AI agents execute useful tasks safely without unrestricted access to sensitive systems?"
+          link="/projects/secure-agent-execution"
+          imgSrc="/images/secure-agent-execution.svg"
+          altText="Secure Agent Execution project cover"
+          sameTab
+        />
+
+        <ProjectItems
           title="NBA Player Similarity"
           description="Select a player from the current NBA season and discover their five closest historical player matches using Euclidean distance."
           link="https://nba-player-similarity.vercel.app/"
@@ -23,15 +32,6 @@ export default function Projects() {
           link="/projects/fantasy-football"
           imgSrc="/images/fantasy-football.svg"
           altText="View Fantasy Football Awards Dashboard"
-          sameTab
-        />
-
-        <ProjectItems
-          title="Secure Agent Execution"
-          description="How can AI agents execute useful tasks safely without unrestricted access to sensitive systems?"
-          link="/projects/secure-agent-execution"
-          imgSrc="/images/secure-agent-execution.svg"
-          altText="Secure Agent Execution project cover"
           sameTab
         />
 
