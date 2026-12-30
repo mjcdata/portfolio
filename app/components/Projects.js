@@ -27,6 +27,15 @@ export default function Projects() {
         />
 
         <ProjectItems
+          title="Secure Agent Execution"
+          description="How can AI agents execute useful tasks safely without unrestricted access to sensitive systems?"
+          link="/projects/secure-agent-execution"
+          imgSrc="/images/secure-agent-execution.svg"
+          altText="Secure Agent Execution project cover"
+          sameTab
+        />
+
+        <ProjectItems
           title="Healthcare Claims Intelligence"
           description="An interactive Tableau dashboard analyzing synthetic healthcare claims data to identify cost drivers, compare in-network and out-of-network costs, and evaluate opportunities to reduce allowed cost through network utilization shifts."
           link="/projects/healthcare-claims"
