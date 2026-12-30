@@ -51,6 +51,10 @@ My data analytics projects also demonstrate experience with technologies includi
 
 The `/projects/fantasy-football` page embeds the [original awards recap](https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html) without changing its design, charts, or content. To update the awards, follow the [Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally) and publish the reviewed recap there. No portfolio rebuild is needed. The portfolio page also links to the Fantasy Football source repository.
 
+### Secure Agent Execution
+
+[Open Secure Agent Execution](https://malcolmjconnor.com/projects/secure-agent-execution) to explore a simulated permission lab and evidence from a scoped AI agent execution experiment. No live devices or credentials are connected to the demonstration.
+
 ### Healthcare Claims Intelligence
 
 A healthcare analytics project using synthetic claims data to identify cost drivers and opportunities to reduce allowed costs.
