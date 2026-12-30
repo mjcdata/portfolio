@@ -41,6 +41,10 @@ My data analytics projects also demonstrate experience with technologies includi
 
 [View projects on the portfolio](https://malcolmjconnor.com/#projects)
 
+### Secure Agent Execution
+
+[Open Secure Agent Execution](https://malcolmjconnor.com/projects/secure-agent-execution) to explore a simulated permission lab and evidence from a scoped AI agent execution experiment. No live devices or credentials are connected to the demonstration.
+
 ### NBA Player Similarity
 
 [Open NBA Player Similarity](https://nba-player-similarity.vercel.app/) to select a player from the current NBA season and find their five closest historical matches.
@@ -50,10 +54,6 @@ My data analytics projects also demonstrate experience with technologies includi
 [Open the Fantasy Football Awards Dashboard](https://malcolmjconnor.com/projects/fantasy-football) for trophy counts and awards based on weekly ESPN fantasy football lineups and scoring.
 
 The `/projects/fantasy-football` page embeds the [original awards recap](https://mjcdata.github.io/fantasy-football/fantasy-elite-awards.html) without changing its design, charts, or content. To update the awards, follow the [Fantasy Football refresh workflow](https://github.com/mjcdata/fantasy-football#refresh-locally) and publish the reviewed recap there. No portfolio rebuild is needed. The portfolio page also links to the Fantasy Football source repository.
-
-### Secure Agent Execution
-
-[Open Secure Agent Execution](https://malcolmjconnor.com/projects/secure-agent-execution) to explore a simulated permission lab and evidence from a scoped AI agent execution experiment. No live devices or credentials are connected to the demonstration.
 
 ### Healthcare Claims Intelligence
 
